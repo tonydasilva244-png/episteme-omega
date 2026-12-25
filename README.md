@@ -1,13 +1,20 @@
 # EPISTEME Ω
 
-An independent, early-stage research project investigating epistemic reliability in AI systems.
+Experimental research on epistemic reliability, uncertainty, evidence retrieval and revision of judgments in AI systems.
 
-## Research questions
-- When should a system revise its conclusions or abstain?
-- Can independent evaluation distinguish genuine correction from accidental improvement?
-- How can alternative representations expose hidden assumptions?
+**Status: private research preview.** This repository contains selected historical code and aggregate synthetic results, not a complete executable framework. No independent reproduction or general capability claim is made.
 
-## Status
-Exploratory research. This repository is a documentation starter, not a validated cognitive architecture or a complete experimental implementation. Historical experiments require source audit and reproducibility checks before publication.
+## Research tracks
 
-See RESEARCH.md and ROADMAP.md.
+- PRUDENTIA: correction versus regression and preservation of valid judgments.
+- APORIA: diagnosis, corrective action selection and uncertainty under limited observations.
+- MNEMOS: evidence retrieval and memory reliability.
+- CONTINUITAS: documented disagreement and continuity; raw dialogue withheld.
+
+## Reproducibility
+
+See [release readiness audit](docs/AUDIT.md), [review status](docs/REVIEW_STATUS.md) and [source manifest](docs/source_manifest.csv). The standalone analytical script can be run with Python 3: `python experiments/PRUDENTIA-P3-Revue/Calculs_analytiques.py`. This does not reproduce the historical campaigns.
+
+## Licensing
+
+Apache-2.0 is proposed pending confirmation of rights and owner approval. No license is granted by this preview.
